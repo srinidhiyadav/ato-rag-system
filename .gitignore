@@ -1,0 +1,23 @@
+# API Keys — NEVER commit this
+.env
+
+# Virtual environment
+venv/
+
+# ChromaDB — too large for GitHub, rebuilt via ingest.py
+vectorstore/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log

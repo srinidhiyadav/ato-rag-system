@@ -1,0 +1,152 @@
+[
+  {
+    "question": "Can I claim my laptop as a tax deduction?",
+    "answer": "Yes, you can claim your laptop as a tax deduction if you use it for work purposes. If you use it for both work and personal purposes, you can only claim the work-related portion. For laptops costing $300 or less used more than 50% for work, you can claim an immediate deduction. For laptops costing more than $300, you claim the decline in value over its effective life. You must have records of your expenses and work usage.",
+    "context": "Computers and laptops are generally depreciating assets which decline in value over the time you use them. To claim a deduction for computers, laptops and software expenses you must: incur the cost and use the item to perform your work duties, work out if you can claim the cost of the item in the income year you buy it or the decline in value over its effective life, have a record of your expenses and use of the item. When you use the items for both private and work purposes, you need to apportion your deduction. You can only claim the work-related use of the item as a deduction.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/tools-computers-and-items-you-use-for-work/computers-laptops-and-software"
+  },
+  {
+    "question": "What is the Medicare levy rate in Australia?",
+    "answer": "The Medicare levy is 2% of your taxable income for most Australian residents. Low-income earners may be eligible for a reduction or exemption based on their taxable income. A Medicare levy reduction is based on your taxable income, while a Medicare levy exemption is based on specific categories.",
+    "context": "Australian residents for tax purposes are subject to a Medicare levy of 2% of their taxable income unless they qualify for a reduction or exemption. A Medicare levy reduction is based on your taxable income. A Medicare levy exemption is based on specific categories. You need to consider your eligibility for a reduction or an exemption separately.",
+    "source": "https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy"
+  },
+  {
+    "question": "What is the Medicare levy surcharge and who has to pay it?",
+    "answer": "The Medicare levy surcharge (MLS) is an additional levy paid by higher-income earners who do not have private patient hospital cover. For the 2023-24 financial year, the single income threshold is $93,000. If your income exceeds this threshold and you do not have appropriate private hospital cover for the full year, you must pay the MLS for the period you were not covered.",
+    "context": "In 2023-24, Jacinta was single and had no dependants. She had income for MLS purposes of $95,000. Because Jacinta's income for MLS purposes was above the single surcharge threshold of $93,000 and she did not have private patient hospital cover for the full year, she will have to pay MLS for the part of the year that she did not have private cover.",
+    "source": "https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge"
+  },
+  {
+    "question": "How do I claim work from home expenses?",
+    "answer": "You can claim work from home expenses using two methods: the fixed rate method or the actual cost method. The fixed rate method allows you to claim 67 cents per hour worked from home, covering running expenses including electricity, gas, stationery, computer consumables, internet and phone. The actual cost method requires you to calculate the actual expenses you incurred. You cannot claim occupancy expenses such as rent, mortgage interest, or house insurance premiums.",
+    "context": "Running expenses relate to the use of facilities within your home. Check your eligibility to calculate your working from home expenses using the fixed rate method. Check if you are eligible to calculate your work from home expenses using the actual cost method. Employees generally can't claim occupancy expenses such as rent, mortgage interest, house insurance premiums, council and water rates and land taxes.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/work-related-deductions/working-from-home-expenses"
+  },
+  {
+    "question": "What is the fixed rate for working from home in 2024?",
+    "answer": "The fixed rate for working from home is 67 cents per hour. This rate covers running expenses including electricity, gas, stationery, computer consumables, internet and phone usage. It no longer requires a dedicated office space set aside exclusively for work. You can also separately claim the decline in value of depreciating assets and equipment, including repairs and maintenance.",
+    "context": "Those working from home can now claim 67c per hour. The revised fixed rate of 67c per working hour covers running expenses including electricity, gas, stationery, computer consumables, internet and phone, no longer requires an office or area of the home set aside exclusively for business, allows the use of a portion of the decline in value of depreciating assets and equipment, including their repairs and maintenance costs, to be claimed separately.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/work-related-deductions/working-from-home-expenses"
+  },
+  {
+    "question": "What are the three rules for claiming a tax deduction?",
+    "answer": "According to the ATO, there are three core conditions for any deduction claim: First, the expense must have been paid from your own pocket \u2014 if your employer reimburses you, you cannot claim it. Second, there must be a clear and direct connection between the cost and your income-earning activities \u2014 the expense cannot be private, domestic, or capital in nature. Third, you must have a record of the expense such as a receipt or invoice.",
+    "context": "The ATO outlines three core conditions for any claim: The expense must have been paid from your own pocket. If your employer, a client, or anyone else pays you back for the cost, it is no longer your expense, and you cannot claim a deduction for it. There must be a clear and direct connection between the cost and your income-earning activities. The expense cannot be private, domestic, or capital in nature. If an expense does not meet all three of these non-negotiable rules, you cannot claim it.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim"
+  },
+  {
+    "question": "Can I claim travel from home to work as a deduction?",
+    "answer": "No, in most cases you cannot claim travel between your home and your main place of work as a tax deduction. The ATO classifies travel between your home and your main place of work as a private expense, not a work-related expense.",
+    "context": "The ATO classifies travel between your home and your main place of work as a private expense. No, in most cases. Travel between home and your main place of work is considered private and is not deductible.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim"
+  },
+  {
+    "question": "How long do I need to keep tax records in Australia?",
+    "answer": "You must keep tax records, including receipts, invoices, and logbooks, for five years from the date you lodge your tax return. Digital copies are acceptable as long as they are clear and legible. This applies to individuals, investors, and businesses.",
+    "context": "According to the ATO, you must keep records, including receipts, invoices, and logbooks, for five years from the date you lodge your tax return. Digital copies are acceptable as long as they are clear and legible. This applies to individuals, investors, and businesses.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/records-you-need-to-keep"
+  },
+  {
+    "question": "Can I claim office furniture as a tax deduction?",
+    "answer": "Yes, you can claim office furniture and equipment you use for work as a tax deduction. If the item costs $300 or less and you use it more than 50% of the time for work, you can claim an immediate deduction. For items costing more than $300, you claim the decline in value over its effective life. If you use the furniture for both work and personal purposes, you must apportion the deduction to the work-related portion only.",
+    "context": "Office furniture and equipment are generally depreciating assets which decline in value over time. When you use the items for both private and work purposes, you need to apportion your deduction. You can only claim the work-related use of the item as a deduction. An immediate deduction is available for items that cost $300 or less, if you use them more than 50% of the time for a work purpose.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/tools-computers-and-items-you-use-for-work/office-furniture-and-equipment"
+  },
+  {
+    "question": "What expenses can I NOT claim when working from home?",
+    "answer": "When working from home, you cannot claim: coffee, tea, milk and other general household items even if your employer provides them at work; costs related to your children's education such as iPads or desks for learning; items your employer provides such as a laptop or mobile phone; expenses your employer reimburses you for; and occupancy expenses such as rent, mortgage interest, house insurance premiums, council and water rates.",
+    "context": "Coffee, tea, milk and other general household items your employer may otherwise have provided you with at work. Costs related to children and their education including buying equipment such as iPads and desks. Items your employer provides, for example, a laptop or a mobile phone. Expenses where your employer reimburses you for the cost. Employees generally can't claim occupancy expenses such as rent, mortgage interest, house insurance premiums, council and water rates and land taxes.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/work-related-deductions/working-from-home-expenses"
+  },
+  {
+    "question": "What is the tax free threshold in Australia?",
+    "answer": "The tax-free threshold in Australia is $18,200. If you are an Australian resident for tax purposes and your income is below this amount, you generally do not pay income tax. You can claim the tax-free threshold from your employer by completing a Tax file number declaration form, which reduces the amount of tax withheld from your pay.",
+    "context": "The tax-free threshold is $18,200. If you are an Australian resident for tax purposes, the first $18,200 of your yearly income is not taxed. You can claim the tax-free threshold to reduce the amount of tax withheld from payments made to you. If you have more than one job, you can only claim the tax-free threshold from one employer, generally the one that pays you the most.",
+    "source": "https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold"
+  },
+  {
+    "question": "Can I claim software subscriptions as a work deduction?",
+    "answer": "Yes, you can claim the cost of computer software or programs that you use for work as a tax deduction. Software costing $300 or less and used only for work can be claimed as an immediate deduction in the year of purchase. Software costing more than $300 may need to be claimed as decline in value over its effective life.",
+    "context": "You can claim the cost of associated computer software or programs that you use for work. Items costing $300 or less used only for work can be claimed as an immediate deduction. Items include laptops, portable printers, personal digital assistants, calculators, mobile phones, computer software, protective clothing, briefcases and tools of trade.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/tools-computers-and-items-you-use-for-work/computers-laptops-and-software"
+  },
+  {
+    "question": "What is the Medicare levy surcharge threshold for singles in 2024?",
+    "answer": "For the 2023-24 financial year, the Medicare levy surcharge single income threshold is $93,000. If your income for MLS purposes exceeds $93,000 and you do not have appropriate private patient hospital cover for the full year, you will be liable to pay the Medicare levy surcharge for the period you were not covered.",
+    "context": "The single person MLS threshold of $93,000 applies. Michelle is liable to pay MLS because her $95,000 income for MLS purposes exceeded $93,000. Michael is not liable for MLS because his $69,000 income for MLS purposes was less than $93,000.",
+    "source": "https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge"
+  },
+  {
+    "question": "Can I claim peripherals like a mouse or keyboard as a tax deduction?",
+    "answer": "Yes, you can claim the cost of computer peripherals such as a mouse, keyboard, docking station or cables as a tax deduction if you buy these separately for work use. If the peripheral costs $300 or less and is used for work, you can claim it as an immediate deduction. If used for both work and personal purposes, you must only claim the work-related portion.",
+    "context": "You can also claim the cost of peripherals such as a mouse, keyboard, docking station or cables if you buy these separately. When you use the items for both private and work purposes, you need to apportion your deduction. You can only claim the work-related use of the item as a deduction.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/tools-computers-and-items-you-use-for-work/computers-laptops-and-software"
+  },
+  {
+    "question": "What is salary sacrificing and how does it reduce my tax?",
+    "answer": "Salary sacrificing (also known as salary packaging) is an arrangement where you agree to receive less take-home salary in exchange for your employer providing benefits of similar value. This reduces your taxable income, meaning you pay less income tax. Salary sacrificed super contributions are taxed in the super fund at 15%, which is generally less than your marginal tax rate. You cannot claim a tax deduction for any expense your employer pays for as part of your salary package.",
+    "context": "Salary sacrificing is also known as salary packaging or total remuneration packaging. You and your employer agree for you to receive less income before tax and in return your employer pays for certain benefits of similar value for you. This means you pay less tax on your income. A salary sacrifice arrangement reduces your taxable income, meaning you may pay less tax on your income. These concessional contributions are taxed in the super fund at a rate of 15%, which is generally less than your marginal tax rate. You can't claim a tax deduction for an expense your employer pays for as part of your salary package.",
+    "source": "https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/salary-sacrificing-for-employees"
+  },
+  {
+    "question": "What are reportable fringe benefits and do I need to include them in my tax return?",
+    "answer": "Reportable fringe benefits are benefits your employer provides that have a total taxable value of more than $2,000 during the FBT year. Your employer reports the grossed-up value on your income statement as your Reportable Fringe Benefits Amount (RFBA). You are not taxed directly on your RFBA, but it is included in income tests for some government benefits and obligations. If you lodge through myTax, your pre-filled tax return should already include your RFBA automatically.",
+    "context": "The amount your employer reports is known as your reportable fringe benefits amount (RFBA). Your RFBA is grossed-up to reflect the pre-tax income you would have had to earn, at the highest marginal tax rate (plus the Medicare levy), to buy the benefits yourself. You are not taxed on your RFBA. It is included in income tests for some government benefits and obligations. If you lodge your tax return through a tax agent or online through myTax, you generally do not have to do anything. Your pre-filled tax return should include any RFBA.",
+    "source": "https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/reportable-fringe-benefits-for-employees"
+  },
+  {
+    "question": "What is an income statement and how do I access it?",
+    "answer": "An income statement is a summary of your salary or wages and the tax withheld by your employer for the financial year. It replaces the old payment summary (group certificate). Your employer provides this through Single Touch Payroll and it is available in ATO online services via myGov. You use the information from your income statement to complete your tax return. Your income statement must be marked as tax ready before you lodge.",
+    "context": "Income statements replace payment summaries for most employees. Your employer reports your income and tax withheld information to the ATO through Single Touch Payroll. You can access your income statement through ATO online services via myGov. Your income statement must be tax ready before you use the information to lodge your tax return. If your income statement is not tax ready, wait until your employer finalises it.",
+    "source": "https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements"
+  },
+  {
+    "question": "Can I claim personal super contributions as a tax deduction?",
+    "answer": "Yes, you may be able to claim a deduction for personal superannuation contributions you make to a complying super fund. To claim the deduction, your super fund must have given you an acknowledgment of your valid notice advising them of the amount you intend to claim. If you are 67 years old or older, additional conditions apply. Salary-sacrificed contributions are not included as they are already treated as employer contributions.",
+    "context": "Complete this item only if your superannuation fund or RSA provider has given you an acknowledgment of your valid notice which advised them of the amount you intend to claim as a deduction. If you are 67 years old or older, you can only claim a deduction for personal contributions if you meet certain conditions. Your salary-sacrificed contributions, that is, your reportable employer superannuation contributions, are not included.",
+    "source": "https://www.ato.gov.au/individuals-and-families/your-tax-return/instructions-to-complete-your-tax-return/paper-tax-return-instructions/2024/supplementary-tax-return/deduction-questions-d11-d15/d12-personal-superannuation-contributions-2024"
+  },
+  {
+    "question": "What is the deadline for lodging my Australian tax return?",
+    "answer": "The deadline for lodging your individual Australian tax return is 31 October each year. The Australian tax year runs from 1 July to 30 June. If you use a registered tax agent to lodge on your behalf, they may be able to lodge after the 31 October deadline depending on your personal circumstances. It is important to lodge on time even if you cannot pay straight away to avoid late lodgment penalties.",
+    "context": "Australian tax returns for the tax year beginning 1 July and ending 30 June of the following year are generally due on 31 October after the end of the tax year. The deadline for you to report for the Australian income year (1 July to 30 June) is 31 October. It is important you lodge on time, even if you can't pay straight away, as you'll avoid a penalty for lodging late. You can use an Australian registered tax agent to lodge on your behalf.",
+    "source": "https://www.ato.gov.au/individuals-and-families/your-tax-return"
+  },
+  {
+    "question": "Can I claim a deduction for working from home if my employer also provides a laptop?",
+    "answer": "If your employer provides you with a laptop or other equipment for work, you cannot claim a deduction for the decline in value of that employer-provided item. However, you may still be able to claim other working from home expenses such as electricity, internet, and phone costs using the fixed rate method of 67 cents per hour, as long as you are genuinely working from home and not being reimbursed for those expenses.",
+    "context": "You cannot claim the decline in value of items primarily for use in your employment if the item was provided to you by your employer, or some or all of the cost of the item was paid or reimbursed by your employer, and the benefit was exempt from fringe benefits tax. Items include laptops, portable printers, personal digital assistants, calculators, mobile phones, computer software. Expenses where your employer reimburses you for the cost cannot be claimed.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim/work-related-deductions/working-from-home-expenses"
+  },
+  {
+    "question": "What is the low income tax offset and who is eligible?",
+    "answer": "The low income tax offset (LITO) is a tax offset available to Australian residents who earn below a certain income threshold. It reduces the amount of tax you pay. The offset is automatically calculated by the ATO when you lodge your tax return based on your taxable income. You do not need to separately claim it \u2014 the ATO applies it automatically when assessing your return.",
+    "context": "Check if you are eligible for the low income tax offset (LITO). The low income tax offset reduces the amount of tax you pay. Deductions reduce your taxable income. Check whether you will receive a tax offset and how to calculate it. The ATO works out tax offset amounts automatically based on information in your tax return. Income is used to work out your eligibility for some tax offsets and benefits.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/tax-offsets/low-income-tax-offset"
+  },
+  {
+    "question": "What does myTax estimate mean and is it the final amount?",
+    "answer": "The myTax estimate is an estimate only, calculated using the information currently in your tax return. It may differ from the final assessment for several reasons \u2014 for example, if you lodge before all pre-fill information is available, or if your refund is offset against an existing debt with the ATO or other government agencies. After the ATO processes your return, they issue a notice of assessment which shows your final tax position.",
+    "context": "Your myTax estimate is an estimate only. We calculate your myTax estimate using the information currently in your tax return. Your myTax estimate may differ from the final balance of your assessment. After we process your return, we will issue you a notice of assessment. You may receive a lower refund than expected if your credit or refund has been offset against another debt, including a debt on hold with us or debts you have with other government agencies.",
+    "source": "https://www.ato.gov.au/individuals-and-families/your-tax-return/instructions-to-complete-your-tax-return/mytax-instructions/2024/estimate"
+  },
+  {
+    "question": "What is the difference between an employee and an independent contractor for tax purposes?",
+    "answer": "Employees and independent contractors have different tax and super obligations. Employees have tax withheld by their employer through PAYG withholding and receive super guarantee contributions. Independent contractors are responsible for paying their own tax through quarterly PAYG instalments and generally manage their own superannuation. Being called a contractor does not automatically make you one \u2014 the actual working arrangement determines your status.",
+    "context": "Work out if you're an employee or contractor, what to do when you leave the workforce or go overseas for work. Employees have tax withheld by their employer through pay as you go withholding. Independent contractors are responsible for managing their own tax obligations. Being called a contractor does not automatically make you one for tax purposes \u2014 the actual working arrangement determines your status.",
+    "source": "https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/employee-or-independent-contractor-what-s-the-difference"
+  },
+  {
+    "question": "Can I claim a deduction for union fees or professional memberships?",
+    "answer": "Yes, you can claim deductions for union fees and professional membership fees that are directly related to your employment or income-earning activities. These fall under work-related deductions. You must have paid the fees yourself and not been reimbursed by your employer, and you must keep records such as receipts or statements as evidence of the expense.",
+    "context": "Deductions for union fees, professional memberships, working with children check, agency fees and commissions. You can claim deductions for expenses that directly relate to earning your employment income. The expense must have been paid from your own pocket and there must be a direct connection between the cost and your income-earning activities.",
+    "source": "https://www.ato.gov.au/individuals-and-families/income-deductions-offsets-and-records/deductions-you-can-claim"
+  },
+  {
+    "question": "What happens if I lodge my tax return late in Australia?",
+    "answer": "If you lodge your tax return after the 31 October deadline without using a registered tax agent, you may receive a failure to lodge penalty from the ATO. It is important to lodge on time even if you cannot pay any tax owing straight away. If you are using a registered tax agent, they may be able to lodge after the 31 October deadline depending on your circumstances, so you should contact them for advice.",
+    "context": "It is important you lodge on time, even if you can't pay straight away, as you'll avoid a penalty for lodging late. The deadline for you to report for the Australian income year (1 July to 30 June) is 31 October. You can use an Australian registered tax agent to lodge on your behalf. They can lodge after the usual 31 October deadline. The due date will depend on your personal circumstance. Contact your tax agent for advice.",
+    "source": "https://www.ato.gov.au/individuals-and-families/your-tax-return"
+  }
+]

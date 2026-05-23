@@ -1,0 +1,49 @@
+============================================================
+SECTION: Jobs And Employment Types
+Seed: https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types
+============================================================
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-independent-contractor
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-overseas
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/varying-your-payg-withholding
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/employee-or-independent-contractor-what-s-the-difference
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/tax-for-employees
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/salary-sacrificing-for-employees
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/reportable-fringe-benefits-for-employees
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-the-workforce
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/receiving-cash-for-work-you-do
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/workplace-giving-programs-for-employees
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/worker-entitlement-funds
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/employee-or-independent-contractor-what-s-the-difference/employee-or-contractor-tax-and-super-obligations-compared
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/employee-or-independent-contractor-what-s-the-difference/common-myths-about-being-a-contractor
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-overseas/foreign-service-and-foreign-earnings
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold/how-to-claim-the-tax-free-threshold
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold/multiple-jobs-or-change-of-job
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold/paying-tax-on-multiple-sources-of-income
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/employee-or-independent-contractor-what-s-the-difference/what-to-do-if-you-think-you-re-an-employee
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements/access-your-income-statement
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/reportable-fringe-benefits-for-employees/consequences-of-having-a-reportable-fringe-benefits-amount
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements/income-statement-not-tax-ready
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements/lost-or-missing-payment-summary
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/income-statements/incorrect-reportable-employer-super-contributions
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/employment-termination-payments-for-employees
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/your-etp-end-of-year-statement-and-your-tax-return
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/how-etp-components-are-taxed
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/genuine-redundancy-payments
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/death-benefit-employment-termination-payments
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-the-workforce/planning-to-retire
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-the-workforce/transition-to-retirement
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-the-workforce/accessing-your-super-to-retire
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-the-workforce/approved-early-retirement-schemes
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/how-etp-components-are-taxed/the-12-month-rule
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/leaving-your-job/how-etp-components-are-taxed/the-whole-of-income-cap-and-your-tax
+https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/access-your-income-statement
+
+============================================================
+TOTAL LINKS IN SECTION: 39
+PAGES FETCHED: 40
+ELAPSED SECONDS: 28.0
+============================================================
