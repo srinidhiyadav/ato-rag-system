@@ -1,4 +1,4 @@
-# ATO Tax Assistant — Production RAG System
+# ATO Tax Assistant Production RAG System
 
 An AI-powered question answering system for Australian individual tax returns, built on official ATO documentation with hybrid retrieval, citation enforcement, and automated quality evaluation.
 
