@@ -174,6 +174,16 @@ Runs all 25 golden Q&A pairs through the full pipeline and prints a scored resul
 
 ---
 
+## Demo
+
+![ATO Tax Assistant UI](assets/ui_screenshot.png)
+
+## Evaluation Results
+
+![Evaluation Results](assets/evaluation_results.png)
+
+---
+
 ## Disclaimer
 
 This system provides general information only, sourced from official ATO documentation. It is not financial or tax advice. Always consult a registered tax agent for advice specific to your situation.
